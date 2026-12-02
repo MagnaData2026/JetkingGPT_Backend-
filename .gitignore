@@ -9,3 +9,4 @@ chroma_db/
 *embeddings_cache.json
 staff_accounts.json
 sessions.json
+*.bat
